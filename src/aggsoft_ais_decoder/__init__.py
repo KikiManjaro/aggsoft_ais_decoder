@@ -9,11 +9,15 @@ from .models import (
     Position,
 )
 from .constants import NAV_STATUS_MAP, VESSEL_TYPES, DEFAULT_BASE_URL
+from .stream import NMEAStreamDecoder, StreamStats, decode_nmea_stream
 
 __all__ = [
     "AISDecoderClient",
     "decode",
     "decode_batch",
+    "NMEAStreamDecoder",
+    "StreamStats",
+    "decode_nmea_stream",
     "AISDecodeError",
     "InvalidMessageError",
     "NetworkError",
